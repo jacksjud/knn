@@ -3,3 +3,4 @@ pyvenv.cfg
 include
 lib
 bin
+.DS_Store
